@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="一个温柔地告诉你现在该做什么的小房间。" />
+  <title>今天先做什么</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script defer src="./src/app.js"></script>
+</head>
+<body>
+  <div class="mobile-bar">
+    <button class="hamburger" data-action="open-drawer" aria-label="打开菜单">☰</button>
+    <div class="mobile-title">今天先做什么</div>
+  </div>
+
+  <div class="drawer-scrim" id="drawer">
+    <aside class="drawer" id="drawerContent"></aside>
+  </div>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main-wrap">
+      <div class="main" id="app"></div>
+    </main>
+  </div>
+
+  <div class="modal-layer" id="reviewModal"></div>
+  <div class="save-status" id="saveStatus">已保存 · 刚刚</div>
+</body>
+</html>

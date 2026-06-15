@@ -1,0 +1,10 @@
+{
+  "name": "today-first-do",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个温柔地告诉你现在该做什么的小房间。",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "start": "python3 -m http.server 5173"
+  }
+}
